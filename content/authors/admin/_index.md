@@ -15,13 +15,13 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Lecturer, CSE
+role: Lecturer, RME
 # Machine Learning Engineer
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: East West University
-    url: https://www.ewubd.edu/
+  - name: University of Dhaka
+    url: https://www.du.ac.bd/
   # - name: Advanced Chemical Industries (ACI)
   #   url: https://www.aci-bd.com/
 
@@ -83,9 +83,9 @@ highlight_name: true
 <!-- **About me** -->
 
 # Hello There (･ω･)ﾉ
-I'm currently a lecturer at East West University, Dhaka. I completed my Honors and Masters in Robotics and Mechatronics Engineering from The University of Dhaka. My research is focused on computer vision, deep learning, human-robot interaction, Graph Neural Networks and Geometric Deep Learning. I am also interested in geometric topology and symmetry in both nature and art. 
+I'm currently a lecturer in the Department of Robotics and Mechatronics Engineering at the University of Dhaka. I completed my Honors and Masters from the same institution. My research is focused on computer vision, deep learning, human-robot interaction, Graph Neural Networks and Geometric Deep Learning. I am also interested in geometric topology and symmetry, in both nature and art.
 
-In my free time, I make generative art using [`processing`](https://processing.org/), JavaScript and Python. I also love 3D modelling and 3D printing. I occasionally write about things I'm interested in and post them on this site.
+In my free time, I make generative art using [`processing`](https://processing.org/), JavaScript and Python. I also love 3D modelling, 3D printing and occaionally making games in [`godot`](https://godotengine.org/). I occasionally write about things I'm interested in and post them on this site. 
 
 I'm also the Pop!_rep for Bangladesh. So, if you're from BD and are in need of some [`system76 stickers`](https://system76.com/merch/stickers), feel free to ask :)
 
